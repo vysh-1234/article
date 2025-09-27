@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Book Collection</title>
+  <link rel="stylesheet" href="page.css" />
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+  <div class="title">Book Collection</div>
+  <div class="nav-links">
+    <a href="#home">Home</a>
+    <a href="#books">Books</a>
+    <a id="orderBtn">Order</a>
+    <a id="loginBtn">Login</a>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+  <div class="text">
+    <h2>Discover Your Next Favorite Book</h2>
+    <p>Explore the best collection of books curated just for you.</p>
+    <a href="#books" class="button">Browse Books</a>
+  </div>
+  <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=400&q=80" alt="Books Image" />
+</section>
+
+<!-- Book Section -->
+<section class="book-section" id="books">
+  <div class="book-tails">
+    <div class="tail-container">
+      <div class="tail-label">Book1</div>
+      <div class="tail" id="book1"></div>
+    </div>
+    <div class="tail-container">
+      <div class="tail-label">Book2</div>
+      <div class="tail" id="book2"></div>
+    </div>
+    <div class="tail-container">
+      <div class="tail-label">Book3</div>
+      <div class="tail" id="book3"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Order Modal -->
+<div id="orderModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h3>Order a Book</h3>
+    <form id="orderForm">
+      <label for="bookTitle">Book Title</label>
+      <input type="text" id="bookTitle" name="bookTitle" required />
+
+      <label for="quantity">Quantity</label>
+      <input type="number" id="quantity" name="quantity" min="1" required />
+
+      <label for="name">Your Name</label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" maxlength="10" required />
+
+      <label for="address">Address</label>
+      <textarea id="address" name="address" rows="3" required></textarea>
+
+      <button type="submit">Place Order</button>
+    </form>
+  </div>
+</div>
+
+<!-- Login Modal -->
+<div id="loginModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h3>Login</h3>
+    <form id="loginForm">
+      <label for="loginEmail">Email</label>
+      <input type="email" id="loginEmail" name="loginEmail" required />
+
+      <label for="loginPassword">Password</label>
+      <input type="password" id="loginPassword" name="loginPassword" required />
+
+      <button type="submit">Login</button>
+    </form>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer>
+  <p>&copy; 2025 Book Collection. All rights reserved. | Created by YourName</p>
+</footer>
+
+<!-- Scripts -->
+<script src="page.js"></script>
+</body>
+</html>
